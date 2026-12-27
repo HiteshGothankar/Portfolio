@@ -4,8 +4,9 @@ import { ref } from 'vue'
 const activeLink = ref('') 
 
 const navLinks = [
-  { id: 'about', label: 'About' },
-  { id: 'skills', label: 'Skills' },
+  { id: 'about', label: 'About Me' },
+  { id: 'techstack', label: 'Techstack' },
+  { id: 'process', label:'Process' },
   { id: 'experience', label: 'Experience' },
   { id: 'projects', label: 'Projects' },
 ]
@@ -36,16 +37,16 @@ onMounted(() => {
 
 <template>
   <div class="w-full">
-    <div class="fixed top-0 left-0 right-0 z-50 mx-auto px-[4%] md:px-[3%] xl:px-[0%] py-6">
+    <div class="fixed top-0 left-0 right-0 z-50">
       <nav
-        class="max-w-7xl mx-auto bg-white/15 backdrop-blur-md bg-clip-padding backdrop-filter bg-opacity-40 shadow-lg border border-gray-50/30 rounded-2xl">
+        class="bg-white/5 backdrop-blur-sm bg-clip-padding backdrop-filter bg-opacity-40 shadow-lg">
         <div class="px-4 sm:px-6 lg:px-8">
-          <div class="flex items-center justify-between h-14 lg:h-16">
+          <div class="max-w-[1250px] mx-auto flex items-center justify-between h-14 lg:h-16">
 
             <!-- Logo Section -->
             <div class="flex-shrink-0">
               <a href="#" class="flex items-center" @click="setActive(), closeMobileMenu()">
-                <img class="h-7 w-auto lg:h-8 transition-all duration-200 hover:scale-105" src="/images/portfolio-logo.png"
+                <img class="h-7 w-auto lg:h-8 transition-all duration-200 hover:scale-105" src="/images/Logo.png"
                   alt="Portfolio Logo" />
               </a>
             </div>
@@ -54,8 +55,8 @@ onMounted(() => {
             <div class="hidden lg:block">
               <div class="flex items-center space-x-1 xl:space-x-2">
                 <a v-for="link in navLinks" :key="link.id" :href="`#${link.id}`" @click="setActive(link.id)" :class="[
-                  'text-gray-200 hover:text-[#ca8a04] px-4 py-2 rounded-lg text-base font-medium transition-all duration-200 hover:scale-105',
-                  activeLink === link.id ? 'text-yellow-500 font-medium underline underline-offset-4 decoration-2' : ''
+                  'hover:text-[#ff6b35] px-4 py-2 rounded-lg text-[14px] font-medium transition-all uppercase duration-200 hover:scale-105',
+                  activeLink === link.id ? 'text-[#ff6b35] font-medium underline underline-offset-4 decoration-1' : 'text-gray-300'
                 ]">
                   {{ link.label }}
                 </a>
@@ -65,7 +66,7 @@ onMounted(() => {
             <!-- Mobile menu button -->
             <div class="lg:hidden">
               <button @click="toggleMobileMenu"
-                class="inline-flex items-center justify-center p-2 rounded-lg text-gray-200 hover:text-gray-300 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-[#395886] transition-colors duration-200"
+                class="inline-flex items-center justify-center p-2 rounded-lg text-gray-200 hover:text-gray-300 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-[#ff6b35] transition-colors duration-200"
                 :class="{ 'bg-transparent': isMobileMenuOpen }">
                 <svg class="h-6 w-6 transition-transform duration-200" :class="{ 'rotate-180': isMobileMenuOpen }"
                   fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -80,7 +81,7 @@ onMounted(() => {
         </div>
 
         <!-- Mobile menu -->
-        <div v-show="isMobileMenuOpen" class="lg:hidden bg-transparent border-t border-gray-500 shadow-lg rounded-b-2xl"
+        <div v-show="isMobileMenuOpen" class="lg:hidden bg-transparent border-t border-[#ff6b35]/20 shadow-lg rounded-b-2xl"
           :class="{ 'animate-fade-in': isMobileMenuOpen }">
           <div class="px-4 sm:px-6">
             <div class="py-4 space-y-2">
@@ -88,8 +89,8 @@ onMounted(() => {
               <!-- Mobile Navigation Links -->
               <a v-for="link in navLinks" :key="link.id" :href="`#${link.id}`"
                 @click="setActive(link.id), closeMobileMenu()" :class="[
-                  'text-gray-200 hover:text-[#ca8a04] hover:bg-gray-300 block px-4 py-3 rounded-lg text-base font-medium transition-all duration-200',
-                  activeLink === link.id ? 'text-yellow-500 font-medium bg-blue-50' : ''
+                  'text-gray-200 hover:text-[#ff6b35] hover:bg-[#ff6b35] block px-4 py-3 rounded-lg text-base font-medium transition-all duration-200',
+                  activeLink === link.id ? 'text-[#ff6b35] font-medium bg-[#ff6b35]' : ''
                 ]">
                 {{ link.label }}
               </a>
