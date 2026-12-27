@@ -307,7 +307,7 @@ onBeforeUnmount(() => {
                   ></div>
 
                   <img
-                    src="/images/main-image.png"
+                    src="/images/hero-image.png"
                     alt="Hitesh, frontend developer"
                     width="480"
                     height="480"
@@ -464,7 +464,7 @@ onBeforeUnmount(() => {
       </section>
 
       <!-- Techstack -->
-      <span id="Techstack" class="mt-[-100px] pb-[100px] block">&nbsp;</span>
+      <span id="techstack" class="mt-[-100px] pb-[100px] block">&nbsp;</span>
       <section class="Techstack">
         <div class="overflow-hidden pb-17 lg:pb-30">
           <div class="max-w-7xl h-auto mx-auto px-4 sm:px-6 lg:px-8">
