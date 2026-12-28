@@ -61,7 +61,7 @@ const socials = [
           target="_blank"
           rel="noopener noreferrer"
           :aria-label="s.label"
-          class="group flex items-center gap-2 border border-white/10 bg-white/[0.03] px-4 py-2.5 font-mono text-[11px] md:text-xs uppercase tracking-widest text-gray-300 transition-all duration-300 hover:-translate-y-1 hover:border-[#ff6b35] hover:text-[#ff6b35] hover:shadow-[0_0_20px_rgba(255,107,53,0.25)]"
+          class="group flex items-center justify-center gap-2 border border-white/10 bg-white/[0.03] px-4 py-2.5 font-mono text-[11px] md:text-xs uppercase tracking-widest text-gray-300 transition-all duration-300 hover:-translate-y-1 hover:border-[#ff6b35] hover:text-[#ff6b35] hover:shadow-[0_0_20px_rgba(255,107,53,0.25)]"
         >
           <img
             :src="s.icon"

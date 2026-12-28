@@ -324,7 +324,7 @@ onBeforeUnmount(() => {
                   REACTJS
                 </div>
                 <div
-                  class="flex absolute -right-15 top-1/2 items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 lg:py-1.5 text-[9px] md:text-[10px] lg:text-[11px] font-medium tracking-widest text-white/80 backdrop-blur-md animate-float [animation-delay:-2s]"
+                  class="flex absolute -right-12 lg:-right-15 top-1/2 items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 lg:py-1.5 text-[9px] md:text-[10px] lg:text-[11px] font-medium tracking-widest text-white/80 backdrop-blur-md animate-float [animation-delay:-2s]"
                 >
                   <span class="size-1 mb-0.5 lg:mb-0 lg:size-1.5 rounded-full bg-[#ff6b35]"></span>
                   OPEN TO WORK
